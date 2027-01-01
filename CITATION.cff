@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: If you use this software, formal proof library, or research manuscript collection, please cite
+  it using the metadata below (released under MITNC-1.1).
+type: software
+title: 'THEIA Algorithms (theia-algorithms): Certified Positive-Cone Algorithms, Coding, and Idealized
+  Circuit Verification'
+version: 0.1.4
+date-released: '2027-01-01'
+authors:
+- family-names: Phoenix
+  alias: OperatorPhoenix
+  website: https://github.com/OperatorPhoenix
+repository-code: https://github.com/OperatorPhoenix/theia-algorithms
+url: https://github.com/OperatorPhoenix/open-library
+license-url: https://github.com/OperatorPhoenix/theia-algorithms/blob/main/LICENSE
+abstract: Standalone Lean 4 and exact-rational Python verification package covering ten classical algorithm,
+  error-correcting code, cryogenic surface-code decoding, and Pelgrom ratiometric calibration families
+  under an explicit four-level idealized hardware claim-scoping contract.
+keywords:
+- theia-algorithms
+- verified-algorithms
+- error-correcting-codes
+- network-flow
+- analog-calibration
+- lean4
+references:
+- type: report
+  title: 'P02: Positive-Cone Clockless Computation'
+  authors:
+  - family-names: Phoenix
+    alias: OperatorPhoenix
+    website: https://github.com/OperatorPhoenix
+  year: 2027
+  url: https://github.com/OperatorPhoenix/open-library/blob/main/papers/manuscripts/P02_clockless_silicon_hardware_and_algorithms.md

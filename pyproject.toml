@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.48.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "theia-algorithms"
+version = "0.1.4"
+description = "THEIA Algorithms & Idealized Hardware: 10 Certified Positive-Cone Algorithm, Coding, QEC & Pelgrom Families Paired with Independent Exact Oracles"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "LicenseRef-MITNC-1.1"
+license-files = ["LICENSE"]
+dependencies = [
+    "numpy>=1.24",
+    "arche-dynamics>=0.1.6,<0.2",
+    "theia-dynamics>=0.1.6,<0.2",
+]
+
+[project.scripts]
+theia-algorithms = "theia_algorithms.cli:main"
+
+[project.entry-points."theia_dynamics.spokes"]
+algorithms = "theia_algorithms.spoke:get_spoke"
+
+[project.urls]
+Homepage = "https://github.com/OperatorPhoenix/theia-algorithms"
+Repository = "https://github.com/OperatorPhoenix/theia-algorithms"
+Issues = "https://github.com/OperatorPhoenix/theia-algorithms/issues"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["theia_algorithms*"]
+
+[tool.setuptools.package-data]
+"*" = ["*.c", "*.h", "*.json", "*.html", "*.css", "*.js", "*.ico", "*.csv", "*.jsonl", "*.md", "*.txt"]

@@ -1,0 +1,42 @@
+{
+  "dist_info_files": {
+    "theia_algorithms-0.1.4.dist-info/METADATA": "06b3d0882979411dfe2cfee44c696cf2db5745d3f89f1fa2025e8e09dba8a1d8",
+    "theia_algorithms-0.1.4.dist-info/RECORD": "4bfedfa2e1422aa27d16045e715fdefef93d7d4d0060cf4db17941f642bf15d0",
+    "theia_algorithms-0.1.4.dist-info/WHEEL": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+    "theia_algorithms-0.1.4.dist-info/entry_points.txt": "c023e7db012aebfdcd8e9498323034526b3b7c57bc2c887c092b61991ba9cce3",
+    "theia_algorithms-0.1.4.dist-info/licenses/LICENSE": "61a195078c8d591bb2b2e8ef6e8e76cf0a19b560ca2046e2d5fa76b0d03f0989",
+    "theia_algorithms-0.1.4.dist-info/top_level.txt": "38cd09e15eca20808d3fa50005b8df50353121a7f025a93a7b398dc138804482"
+  },
+  "dist_name": "theia-algorithms",
+  "expected_wheel_generator": "setuptools (80.9.0)",
+  "installed_file_count": 14,
+  "installed_files": {
+    "theia_algorithms/__init__.py": "6a57d5198a750a4841375db6900846618dc1d96987ccc7954b24c42b6a1ab267",
+    "theia_algorithms/__main__.py": "50fd328dfe5b5339a9958444940e9ce45b9764dbb7b130cc25f3a966ccb706a8",
+    "theia_algorithms/admission.py": "aacd84f9a5394e4583ee947c507981145188ae588c6bcd7b3d2243fc63a48e6e",
+    "theia_algorithms/causal_and_control.py": "16273998bda7b15aaa7aa5def543cb9e263bf0ae5004c5baa0ff97091a949b05",
+    "theia_algorithms/cli.py": "d8db036ebcaae0eb32c9f603c27b4da0856976ecd0bffb84bbba5367c03a9384",
+    "theia_algorithms/coding_sensing_kirchhoff.py": "6a4ad57ffc2af583a79af5094238474d27a242d0b6999958769f0c946641d0d5",
+    "theia_algorithms/deduction_and_inference.py": "2061e0651fb3b0bcca634ea547bfd6dee74cbaf7bb4b378dc5247c519056dc26",
+    "theia_algorithms/demos.py": "58d17e894fb3c55d8d7c5aa0a7cc40346c61b16f320b6872353a7b490078b74c",
+    "theia_algorithms/distributed_and_bft.py": "d7c947def41b510f4d34de6497b882f3c502b555c77fe5d61feef689507c43a4",
+    "theia_algorithms/flow_and_routing.py": "405c296986127475567e2e85c0700351129e174624689070a9d111d55be6c1a4",
+    "theia_algorithms/hardware_qec_pelgrom.py": "59442220186845568650b75bebf02ccd260ea038c720a878c64c34c95d7e19a7",
+    "theia_algorithms/scoping.py": "dd30c3b82f0d0622cf59471bda702123faf969a91f067e8495452e90863df183",
+    "theia_algorithms/semantic_c14.py": "279831890b60fea49e83b066ff2dcd5fb33157ab691bbbc66b76908ff956504a",
+    "theia_algorithms/spoke.py": "a79b3948c775fab23a1d31c83fe94446d87083861ae7ed7325fdd7ac3f350d2f"
+  },
+  "py_pkg": "theia_algorithms",
+  "repo": "theia-algorithms",
+  "schema_version": "open-library-approved-payload-manifest/v2",
+  "source_anchor_sha256": {
+    "CITATION.cff": "b7ac5bb6290b6e2fd76ce19e85e32ec7a65919e8265b2fefb19e1a4f01557d6a",
+    "LICENSE": "61a195078c8d591bb2b2e8ef6e8e76cf0a19b560ca2046e2d5fa76b0d03f0989",
+    "README.md": "d87d6379e42873175d5c4f57b3c1a00f2018a77c4a97503deacfd840b30b3322",
+    "pyproject.toml": "75ceea19a1d6542ccb845ca59b881cb7b52b6be87f7c1e20a557af61a14ca481"
+  },
+  "source_date_epoch": 1798761600,
+  "version": "0.1.4",
+  "wheel_dist_info_sha256": "239681ddf6824c95f6f6a4b0e7e181702e7620d164509c8eabdb5374e992f6fa",
+  "wheel_installed_payload_sha256": "fee3b1e7f827b5b243f5a9865dc20f885fcaba734010fced94c49fd8f1f3186c"
+}

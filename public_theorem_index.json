@@ -1,0 +1,982 @@
+{
+  "b3_metadata_dimensions": [
+    "authorship",
+    "compiler_or_tactic_generation",
+    "scientific_role",
+    "mathematical_extent",
+    "quantitative_non_vacuity",
+    "package_ownership",
+    "stable_identity",
+    "source_provenance"
+  ],
+  "compiler_auxiliary_count": 5,
+  "count": 21,
+  "declaration_count": 21,
+  "deduplicated_aux_accounting": [],
+  "deduplicated_repeat_count": 0,
+  "entries": [
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 25,
+      "file": "TheiaAlgorithms/CausalAndControl.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaAlgorithms.CausalAndControl",
+      "name": "TheiaAlgorithms.CausalAndControl.ta_pearl_do_surgery_backdoor_recovery_and_zero_collateral",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaAlgorithms.CausalAndControl",
+        "owning_package": "theia-algorithms",
+        "owning_root_namespace": "TheiaAlgorithms"
+      },
+      "public_file": "TheiaAlgorithms/CausalAndControl.lean",
+      "public_fqn": "TheiaAlgorithms.CausalAndControl.ta_pearl_do_surgery_backdoor_recovery_and_zero_collateral",
+      "public_line": 25,
+      "public_module": "TheiaAlgorithms.CausalAndControl",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "155d746d9b833213ee8623ba593bb274acafc8f3",
+        "package": "theia-algorithms",
+        "public_file": "TheiaAlgorithms/CausalAndControl.lean",
+        "public_line": 25,
+        "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-algorithms:thm:TheiaAlgorithms.CausalAndControl.ta_pearl_do_surgery_backdoor_recovery_and_zero_collateral",
+      "stable_identity": "urn:theia-algorithms:thm:TheiaAlgorithms.CausalAndControl.ta_pearl_do_surgery_backdoor_recovery_and_zero_collateral",
+      "start_line": 25,
+      "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 63,
+      "file": "TheiaAlgorithms/CausalAndControl.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaAlgorithms.CausalAndControl",
+      "name": "TheiaAlgorithms.CausalAndControl.ta_qp_free_cbf_invariance_and_unshielded_breach_converse",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaAlgorithms.CausalAndControl",
+        "owning_package": "theia-algorithms",
+        "owning_root_namespace": "TheiaAlgorithms"
+      },
+      "public_file": "TheiaAlgorithms/CausalAndControl.lean",
+      "public_fqn": "TheiaAlgorithms.CausalAndControl.ta_qp_free_cbf_invariance_and_unshielded_breach_converse",
+      "public_line": 63,
+      "public_module": "TheiaAlgorithms.CausalAndControl",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "155d746d9b833213ee8623ba593bb274acafc8f3",
+        "package": "theia-algorithms",
+        "public_file": "TheiaAlgorithms/CausalAndControl.lean",
+        "public_line": 63,
+        "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-algorithms:thm:TheiaAlgorithms.CausalAndControl.ta_qp_free_cbf_invariance_and_unshielded_breach_converse",
+      "stable_identity": "urn:theia-algorithms:thm:TheiaAlgorithms.CausalAndControl.ta_qp_free_cbf_invariance_and_unshielded_breach_converse",
+      "start_line": 63,
+      "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 34,
+      "file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+      "name": "TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_04_hamming74_order3_syndrome_intersection_clean_zero_disturb_and_rate_advantage",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+        "owning_package": "theia-algorithms",
+        "owning_root_namespace": "TheiaAlgorithms"
+      },
+      "public_file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+      "public_fqn": "TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_04_hamming74_order3_syndrome_intersection_clean_zero_disturb_and_rate_advantage",
+      "public_line": 34,
+      "public_module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "155d746d9b833213ee8623ba593bb274acafc8f3",
+        "package": "theia-algorithms",
+        "public_file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+        "public_line": 34,
+        "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-algorithms:thm:TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_04_hamming74_order3_syndrome_intersection_clean_zero_disturb_and_rate_advantage",
+      "stable_identity": "urn:theia-algorithms:thm:TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_04_hamming74_order3_syndrome_intersection_clean_zero_disturb_and_rate_advantage",
+      "start_line": 34,
+      "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "compiler_auxiliary",
+      "axioms": [],
+      "compiler_or_tactic_generation": "compiler_generated",
+      "end_line": 1,
+      "file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+      "is_compiler_auxiliary": true,
+      "kind": "def",
+      "mathematical_extent": "structural",
+      "module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+      "name": "TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_04_hamming74_order3_syndrome_intersection_clean_zero_disturb_and_rate_advantage.match_1",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+        "owning_package": "theia-algorithms",
+        "owning_root_namespace": "TheiaAlgorithms"
+      },
+      "public_file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+      "public_fqn": "TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_04_hamming74_order3_syndrome_intersection_clean_zero_disturb_and_rate_advantage.match_1",
+      "public_line": 1,
+      "public_module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "compiler_auxiliary",
+      "source_provenance": {
+        "axioms": [],
+        "canonical_source_revision": "155d746d9b833213ee8623ba593bb274acafc8f3",
+        "package": "theia-algorithms",
+        "public_file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+        "public_line": 1,
+        "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-algorithms:thm:TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_04_hamming74_order3_syndrome_intersection_clean_zero_disturb_and_rate_advantage.match_1",
+      "stable_identity": "urn:theia-algorithms:thm:TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_04_hamming74_order3_syndrome_intersection_clean_zero_disturb_and_rate_advantage.match_1",
+      "start_line": 1,
+      "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 87,
+      "file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+      "name": "TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_05_order3_2sparse_zero_ghost_and_explaining_away_deadzone",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+        "owning_package": "theia-algorithms",
+        "owning_root_namespace": "TheiaAlgorithms"
+      },
+      "public_file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+      "public_fqn": "TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_05_order3_2sparse_zero_ghost_and_explaining_away_deadzone",
+      "public_line": 87,
+      "public_module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "155d746d9b833213ee8623ba593bb274acafc8f3",
+        "package": "theia-algorithms",
+        "public_file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+        "public_line": 87,
+        "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-algorithms:thm:TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_05_order3_2sparse_zero_ghost_and_explaining_away_deadzone",
+      "stable_identity": "urn:theia-algorithms:thm:TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_05_order3_2sparse_zero_ghost_and_explaining_away_deadzone",
+      "start_line": 87,
+      "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "compiler_auxiliary",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "compiler_generated",
+      "end_line": 1,
+      "file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+      "is_compiler_auxiliary": true,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+      "name": "TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_05_order3_2sparse_zero_ghost_and_explaining_away_deadzone._simp_1_1",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+        "owning_package": "theia-algorithms",
+        "owning_root_namespace": "TheiaAlgorithms"
+      },
+      "public_file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+      "public_fqn": "TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_05_order3_2sparse_zero_ghost_and_explaining_away_deadzone._simp_1_1",
+      "public_line": 1,
+      "public_module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "compiler_auxiliary",
+      "source_provenance": {
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "155d746d9b833213ee8623ba593bb274acafc8f3",
+        "package": "theia-algorithms",
+        "public_file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+        "public_line": 1,
+        "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-algorithms:thm:TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_05_order3_2sparse_zero_ghost_and_explaining_away_deadzone._simp_1_1",
+      "stable_identity": "urn:theia-algorithms:thm:TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_05_order3_2sparse_zero_ghost_and_explaining_away_deadzone._simp_1_1",
+      "start_line": 1,
+      "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "compiler_auxiliary",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "compiler_generated",
+      "end_line": 1,
+      "file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+      "is_compiler_auxiliary": true,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+      "name": "TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_05_order3_2sparse_zero_ghost_and_explaining_away_deadzone._simp_1_2",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+        "owning_package": "theia-algorithms",
+        "owning_root_namespace": "TheiaAlgorithms"
+      },
+      "public_file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+      "public_fqn": "TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_05_order3_2sparse_zero_ghost_and_explaining_away_deadzone._simp_1_2",
+      "public_line": 1,
+      "public_module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "compiler_auxiliary",
+      "source_provenance": {
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "155d746d9b833213ee8623ba593bb274acafc8f3",
+        "package": "theia-algorithms",
+        "public_file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+        "public_line": 1,
+        "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-algorithms:thm:TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_05_order3_2sparse_zero_ghost_and_explaining_away_deadzone._simp_1_2",
+      "stable_identity": "urn:theia-algorithms:thm:TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_05_order3_2sparse_zero_ghost_and_explaining_away_deadzone._simp_1_2",
+      "start_line": 1,
+      "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "compiler_auxiliary",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "compiler_generated",
+      "end_line": 1,
+      "file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+      "is_compiler_auxiliary": true,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+      "name": "TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_05_order3_2sparse_zero_ghost_and_explaining_away_deadzone._simp_1_3",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+        "owning_package": "theia-algorithms",
+        "owning_root_namespace": "TheiaAlgorithms"
+      },
+      "public_file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+      "public_fqn": "TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_05_order3_2sparse_zero_ghost_and_explaining_away_deadzone._simp_1_3",
+      "public_line": 1,
+      "public_module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "compiler_auxiliary",
+      "source_provenance": {
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "155d746d9b833213ee8623ba593bb274acafc8f3",
+        "package": "theia-algorithms",
+        "public_file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+        "public_line": 1,
+        "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-algorithms:thm:TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_05_order3_2sparse_zero_ghost_and_explaining_away_deadzone._simp_1_3",
+      "stable_identity": "urn:theia-algorithms:thm:TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_05_order3_2sparse_zero_ghost_and_explaining_away_deadzone._simp_1_3",
+      "start_line": 1,
+      "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "compiler_auxiliary",
+      "axioms": [
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "compiler_generated",
+      "end_line": 1,
+      "file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+      "is_compiler_auxiliary": true,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+      "name": "TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_05_order3_2sparse_zero_ghost_and_explaining_away_deadzone._simp_1_4",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+        "owning_package": "theia-algorithms",
+        "owning_root_namespace": "TheiaAlgorithms"
+      },
+      "public_file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+      "public_fqn": "TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_05_order3_2sparse_zero_ghost_and_explaining_away_deadzone._simp_1_4",
+      "public_line": 1,
+      "public_module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "compiler_auxiliary",
+      "source_provenance": {
+        "axioms": [
+          "propext"
+        ],
+        "canonical_source_revision": "155d746d9b833213ee8623ba593bb274acafc8f3",
+        "package": "theia-algorithms",
+        "public_file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+        "public_line": 1,
+        "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-algorithms:thm:TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_05_order3_2sparse_zero_ghost_and_explaining_away_deadzone._simp_1_4",
+      "stable_identity": "urn:theia-algorithms:thm:TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_05_order3_2sparse_zero_ghost_and_explaining_away_deadzone._simp_1_4",
+      "start_line": 1,
+      "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 146,
+      "file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+      "name": "TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_07_donoho_elad_coherence_uniqueness_and_hamming_two_bit_aliasing_converse",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+        "owning_package": "theia-algorithms",
+        "owning_root_namespace": "TheiaAlgorithms"
+      },
+      "public_file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+      "public_fqn": "TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_07_donoho_elad_coherence_uniqueness_and_hamming_two_bit_aliasing_converse",
+      "public_line": 146,
+      "public_module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "155d746d9b833213ee8623ba593bb274acafc8f3",
+        "package": "theia-algorithms",
+        "public_file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+        "public_line": 146,
+        "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-algorithms:thm:TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_07_donoho_elad_coherence_uniqueness_and_hamming_two_bit_aliasing_converse",
+      "stable_identity": "urn:theia-algorithms:thm:TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_07_donoho_elad_coherence_uniqueness_and_hamming_two_bit_aliasing_converse",
+      "start_line": 146,
+      "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 172,
+      "file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+      "name": "TheiaAlgorithms.CodingSensingAndKirchhoff.ta_c5_zero_error_tanner_ldpc_and_passive_kirchhoff_divider",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+        "owning_package": "theia-algorithms",
+        "owning_root_namespace": "TheiaAlgorithms"
+      },
+      "public_file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+      "public_fqn": "TheiaAlgorithms.CodingSensingAndKirchhoff.ta_c5_zero_error_tanner_ldpc_and_passive_kirchhoff_divider",
+      "public_line": 172,
+      "public_module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "155d746d9b833213ee8623ba593bb274acafc8f3",
+        "package": "theia-algorithms",
+        "public_file": "TheiaAlgorithms/CodingSensingAndKirchhoff.lean",
+        "public_line": 172,
+        "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-algorithms:thm:TheiaAlgorithms.CodingSensingAndKirchhoff.ta_c5_zero_error_tanner_ldpc_and_passive_kirchhoff_divider",
+      "stable_identity": "urn:theia-algorithms:thm:TheiaAlgorithms.CodingSensingAndKirchhoff.ta_c5_zero_error_tanner_ldpc_and_passive_kirchhoff_divider",
+      "start_line": 172,
+      "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 92,
+      "file": "TheiaAlgorithms/CryoQECAndPelgrom.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaAlgorithms.CryoQECAndPelgrom",
+      "name": "TheiaAlgorithms.CryoQECAndPelgrom.c8c_03_ratiometric_common_mode_invariance_shunt_trim_and_msl4_weber_order",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaAlgorithms.CryoQECAndPelgrom",
+        "owning_package": "theia-algorithms",
+        "owning_root_namespace": "TheiaAlgorithms"
+      },
+      "public_file": "TheiaAlgorithms/CryoQECAndPelgrom.lean",
+      "public_fqn": "TheiaAlgorithms.CryoQECAndPelgrom.c8c_03_ratiometric_common_mode_invariance_shunt_trim_and_msl4_weber_order",
+      "public_line": 92,
+      "public_module": "TheiaAlgorithms.CryoQECAndPelgrom",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "155d746d9b833213ee8623ba593bb274acafc8f3",
+        "package": "theia-algorithms",
+        "public_file": "TheiaAlgorithms/CryoQECAndPelgrom.lean",
+        "public_line": 92,
+        "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-algorithms:thm:TheiaAlgorithms.CryoQECAndPelgrom.c8c_03_ratiometric_common_mode_invariance_shunt_trim_and_msl4_weber_order",
+      "stable_identity": "urn:theia-algorithms:thm:TheiaAlgorithms.CryoQECAndPelgrom.c8c_03_ratiometric_common_mode_invariance_shunt_trim_and_msl4_weber_order",
+      "start_line": 92,
+      "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 36,
+      "file": "TheiaAlgorithms/CryoQECAndPelgrom.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaAlgorithms.CryoQECAndPelgrom",
+      "name": "TheiaAlgorithms.CryoQECAndPelgrom.c9c_01_toric_xor4_zero_watt_cryogenic_stabilizer_and_homological_boundary_invariance",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaAlgorithms.CryoQECAndPelgrom",
+        "owning_package": "theia-algorithms",
+        "owning_root_namespace": "TheiaAlgorithms"
+      },
+      "public_file": "TheiaAlgorithms/CryoQECAndPelgrom.lean",
+      "public_fqn": "TheiaAlgorithms.CryoQECAndPelgrom.c9c_01_toric_xor4_zero_watt_cryogenic_stabilizer_and_homological_boundary_invariance",
+      "public_line": 36,
+      "public_module": "TheiaAlgorithms.CryoQECAndPelgrom",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "155d746d9b833213ee8623ba593bb274acafc8f3",
+        "package": "theia-algorithms",
+        "public_file": "TheiaAlgorithms/CryoQECAndPelgrom.lean",
+        "public_line": 36,
+        "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-algorithms:thm:TheiaAlgorithms.CryoQECAndPelgrom.c9c_01_toric_xor4_zero_watt_cryogenic_stabilizer_and_homological_boundary_invariance",
+      "stable_identity": "urn:theia-algorithms:thm:TheiaAlgorithms.CryoQECAndPelgrom.c9c_01_toric_xor4_zero_watt_cryogenic_stabilizer_and_homological_boundary_invariance",
+      "start_line": 36,
+      "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 140,
+      "file": "TheiaAlgorithms/CryoQECAndPelgrom.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaAlgorithms.CryoQECAndPelgrom",
+      "name": "TheiaAlgorithms.CryoQECAndPelgrom.ta_d5_cryo_qec_clean_zero_power_vs_unfrozen_percolation_converse",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaAlgorithms.CryoQECAndPelgrom",
+        "owning_package": "theia-algorithms",
+        "owning_root_namespace": "TheiaAlgorithms"
+      },
+      "public_file": "TheiaAlgorithms/CryoQECAndPelgrom.lean",
+      "public_fqn": "TheiaAlgorithms.CryoQECAndPelgrom.ta_d5_cryo_qec_clean_zero_power_vs_unfrozen_percolation_converse",
+      "public_line": 140,
+      "public_module": "TheiaAlgorithms.CryoQECAndPelgrom",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "155d746d9b833213ee8623ba593bb274acafc8f3",
+        "package": "theia-algorithms",
+        "public_file": "TheiaAlgorithms/CryoQECAndPelgrom.lean",
+        "public_line": 140,
+        "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-algorithms:thm:TheiaAlgorithms.CryoQECAndPelgrom.ta_d5_cryo_qec_clean_zero_power_vs_unfrozen_percolation_converse",
+      "stable_identity": "urn:theia-algorithms:thm:TheiaAlgorithms.CryoQECAndPelgrom.ta_d5_cryo_qec_clean_zero_power_vs_unfrozen_percolation_converse",
+      "start_line": 140,
+      "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 30,
+      "file": "TheiaAlgorithms/DeductionAndInference.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaAlgorithms.DeductionAndInference",
+      "name": "TheiaAlgorithms.DeductionAndInference.c9c_02_tropical_viterbi_bellman_trellis_pruning_and_greedy_trap_recovery",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaAlgorithms.DeductionAndInference",
+        "owning_package": "theia-algorithms",
+        "owning_root_namespace": "TheiaAlgorithms"
+      },
+      "public_file": "TheiaAlgorithms/DeductionAndInference.lean",
+      "public_fqn": "TheiaAlgorithms.DeductionAndInference.c9c_02_tropical_viterbi_bellman_trellis_pruning_and_greedy_trap_recovery",
+      "public_line": 30,
+      "public_module": "TheiaAlgorithms.DeductionAndInference",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "155d746d9b833213ee8623ba593bb274acafc8f3",
+        "package": "theia-algorithms",
+        "public_file": "TheiaAlgorithms/DeductionAndInference.lean",
+        "public_line": 30,
+        "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-algorithms:thm:TheiaAlgorithms.DeductionAndInference.c9c_02_tropical_viterbi_bellman_trellis_pruning_and_greedy_trap_recovery",
+      "stable_identity": "urn:theia-algorithms:thm:TheiaAlgorithms.DeductionAndInference.c9c_02_tropical_viterbi_bellman_trellis_pruning_and_greedy_trap_recovery",
+      "start_line": 30,
+      "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 70,
+      "file": "TheiaAlgorithms/DeductionAndInference.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaAlgorithms.DeductionAndInference",
+      "name": "TheiaAlgorithms.DeductionAndInference.ta_horn_sat_and_stratified_datalog_fixed_point_vs_converse",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaAlgorithms.DeductionAndInference",
+        "owning_package": "theia-algorithms",
+        "owning_root_namespace": "TheiaAlgorithms"
+      },
+      "public_file": "TheiaAlgorithms/DeductionAndInference.lean",
+      "public_fqn": "TheiaAlgorithms.DeductionAndInference.ta_horn_sat_and_stratified_datalog_fixed_point_vs_converse",
+      "public_line": 70,
+      "public_module": "TheiaAlgorithms.DeductionAndInference",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "155d746d9b833213ee8623ba593bb274acafc8f3",
+        "package": "theia-algorithms",
+        "public_file": "TheiaAlgorithms/DeductionAndInference.lean",
+        "public_line": 70,
+        "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-algorithms:thm:TheiaAlgorithms.DeductionAndInference.ta_horn_sat_and_stratified_datalog_fixed_point_vs_converse",
+      "stable_identity": "urn:theia-algorithms:thm:TheiaAlgorithms.DeductionAndInference.ta_horn_sat_and_stratified_datalog_fixed_point_vs_converse",
+      "start_line": 70,
+      "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 35,
+      "file": "TheiaAlgorithms/DistributedCoordination.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaAlgorithms.DistributedCoordination",
+      "name": "TheiaAlgorithms.DistributedCoordination.c10a_02_bipartite_gale_shapley_detailed_balance_vs_roommates_and_schnakenberg_ratchet",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaAlgorithms.DistributedCoordination",
+        "owning_package": "theia-algorithms",
+        "owning_root_namespace": "TheiaAlgorithms"
+      },
+      "public_file": "TheiaAlgorithms/DistributedCoordination.lean",
+      "public_fqn": "TheiaAlgorithms.DistributedCoordination.c10a_02_bipartite_gale_shapley_detailed_balance_vs_roommates_and_schnakenberg_ratchet",
+      "public_line": 35,
+      "public_module": "TheiaAlgorithms.DistributedCoordination",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "155d746d9b833213ee8623ba593bb274acafc8f3",
+        "package": "theia-algorithms",
+        "public_file": "TheiaAlgorithms/DistributedCoordination.lean",
+        "public_line": 35,
+        "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-algorithms:thm:TheiaAlgorithms.DistributedCoordination.c10a_02_bipartite_gale_shapley_detailed_balance_vs_roommates_and_schnakenberg_ratchet",
+      "stable_identity": "urn:theia-algorithms:thm:TheiaAlgorithms.DistributedCoordination.c10a_02_bipartite_gale_shapley_detailed_balance_vs_roommates_and_schnakenberg_ratchet",
+      "start_line": 35,
+      "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 97,
+      "file": "TheiaAlgorithms/DistributedCoordination.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaAlgorithms.DistributedCoordination",
+      "name": "TheiaAlgorithms.DistributedCoordination.c10a_03_huygens_synchronization_vs_tdma_zero_collision_and_antiphase_fairness",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaAlgorithms.DistributedCoordination",
+        "owning_package": "theia-algorithms",
+        "owning_root_namespace": "TheiaAlgorithms"
+      },
+      "public_file": "TheiaAlgorithms/DistributedCoordination.lean",
+      "public_fqn": "TheiaAlgorithms.DistributedCoordination.c10a_03_huygens_synchronization_vs_tdma_zero_collision_and_antiphase_fairness",
+      "public_line": 97,
+      "public_module": "TheiaAlgorithms.DistributedCoordination",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "155d746d9b833213ee8623ba593bb274acafc8f3",
+        "package": "theia-algorithms",
+        "public_file": "TheiaAlgorithms/DistributedCoordination.lean",
+        "public_line": 97,
+        "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-algorithms:thm:TheiaAlgorithms.DistributedCoordination.c10a_03_huygens_synchronization_vs_tdma_zero_collision_and_antiphase_fairness",
+      "stable_identity": "urn:theia-algorithms:thm:TheiaAlgorithms.DistributedCoordination.c10a_03_huygens_synchronization_vs_tdma_zero_collision_and_antiphase_fairness",
+      "start_line": 97,
+      "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 136,
+      "file": "TheiaAlgorithms/DistributedCoordination.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaAlgorithms.DistributedCoordination",
+      "name": "TheiaAlgorithms.DistributedCoordination.ta_distributed_tdma_quorum_tree_and_bft_sync_async_separation",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaAlgorithms.DistributedCoordination",
+        "owning_package": "theia-algorithms",
+        "owning_root_namespace": "TheiaAlgorithms"
+      },
+      "public_file": "TheiaAlgorithms/DistributedCoordination.lean",
+      "public_fqn": "TheiaAlgorithms.DistributedCoordination.ta_distributed_tdma_quorum_tree_and_bft_sync_async_separation",
+      "public_line": 136,
+      "public_module": "TheiaAlgorithms.DistributedCoordination",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "155d746d9b833213ee8623ba593bb274acafc8f3",
+        "package": "theia-algorithms",
+        "public_file": "TheiaAlgorithms/DistributedCoordination.lean",
+        "public_line": 136,
+        "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-algorithms:thm:TheiaAlgorithms.DistributedCoordination.ta_distributed_tdma_quorum_tree_and_bft_sync_async_separation",
+      "stable_identity": "urn:theia-algorithms:thm:TheiaAlgorithms.DistributedCoordination.ta_distributed_tdma_quorum_tree_and_bft_sync_async_separation",
+      "start_line": 136,
+      "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 32,
+      "file": "TheiaAlgorithms/FlowAndRouting.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaAlgorithms.FlowAndRouting",
+      "name": "TheiaAlgorithms.FlowAndRouting.c10a_01_ford_fulkerson_backpressured_mincut_and_blind_splitter_overflow",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaAlgorithms.FlowAndRouting",
+        "owning_package": "theia-algorithms",
+        "owning_root_namespace": "TheiaAlgorithms"
+      },
+      "public_file": "TheiaAlgorithms/FlowAndRouting.lean",
+      "public_fqn": "TheiaAlgorithms.FlowAndRouting.c10a_01_ford_fulkerson_backpressured_mincut_and_blind_splitter_overflow",
+      "public_line": 32,
+      "public_module": "TheiaAlgorithms.FlowAndRouting",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "155d746d9b833213ee8623ba593bb274acafc8f3",
+        "package": "theia-algorithms",
+        "public_file": "TheiaAlgorithms/FlowAndRouting.lean",
+        "public_line": 32,
+        "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-algorithms:thm:TheiaAlgorithms.FlowAndRouting.c10a_01_ford_fulkerson_backpressured_mincut_and_blind_splitter_overflow",
+      "stable_identity": "urn:theia-algorithms:thm:TheiaAlgorithms.FlowAndRouting.c10a_01_ford_fulkerson_backpressured_mincut_and_blind_splitter_overflow",
+      "start_line": 32,
+      "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "end_line": 72,
+      "file": "TheiaAlgorithms/FlowAndRouting.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaAlgorithms.FlowAndRouting",
+      "name": "TheiaAlgorithms.FlowAndRouting.ta_bidirectional_shortest_path_halving_and_zero_detour",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaAlgorithms.FlowAndRouting",
+        "owning_package": "theia-algorithms",
+        "owning_root_namespace": "TheiaAlgorithms"
+      },
+      "public_file": "TheiaAlgorithms/FlowAndRouting.lean",
+      "public_fqn": "TheiaAlgorithms.FlowAndRouting.ta_bidirectional_shortest_path_halving_and_zero_detour",
+      "public_line": 72,
+      "public_module": "TheiaAlgorithms.FlowAndRouting",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "155d746d9b833213ee8623ba593bb274acafc8f3",
+        "package": "theia-algorithms",
+        "public_file": "TheiaAlgorithms/FlowAndRouting.lean",
+        "public_line": 72,
+        "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-algorithms:thm:TheiaAlgorithms.FlowAndRouting.ta_bidirectional_shortest_path_halving_and_zero_detour",
+      "stable_identity": "urn:theia-algorithms:thm:TheiaAlgorithms.FlowAndRouting.ta_bidirectional_shortest_path_halving_and_zero_detour",
+      "start_line": 72,
+      "type_ast_sha256": "46192452ad6eeb2ccc995ed5aa0a152ba58df06913ce370bf4b97fda77828999",
+      "value_ast_sha256": null
+    }
+  ],
+  "extent_stratification_summary": {
+    "all_declaration_extents": {
+      "law": 20,
+      "structural": 1
+    },
+    "classifier": "pti_extent_classifier/v1 (ConstantInfo.type Meta.forallTelescope)",
+    "primary_theorem_extents": {
+      "law": 16
+    }
+  },
+  "package": "theia-algorithms",
+  "primary_declaration_count": 16,
+  "primary_theorem_count": 16,
+  "schema": "open_library_public_theorem_index.b3.v1",
+  "version": "0.1.4"
+}

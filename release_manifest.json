@@ -1,0 +1,67 @@
+{
+  "artifact_digests": {
+    "citation_cff_sha256": "b7ac5bb6290b6e2fd76ce19e85e32ec7a65919e8265b2fefb19e1a4f01557d6a",
+    "public_theorem_index_sha256": "edf1f1614b4fcafd000bbc5a89bbc6fa5e14b54e96806c2d91d82cc0bf7afafc"
+  },
+  "canonical_source_revision": "155d746d9b833213ee8623ba593bb274acafc8f3",
+  "citation_cff_sha256": "a837dbe5c46913e40e7a9f3a564e78ffbebd15ef960769a5b58246abf07890e2",
+  "dist": {
+    "sdist": "theia_algorithms-0.1.0.tar.gz",
+    "sdist_bytes": 62910,
+    "sdist_sha256": "9522fdc9bcdd3055357b1c60d78cb03759bbba1280d9dad27214d46dbe0e3c7f",
+    "wheel": "theia_algorithms-0.1.0-py3-none-any.whl",
+    "wheel_bytes": 50058,
+    "wheel_sha256": "ec18e1ef38472c41e19cb7f6a1898b63996735003133313750f302a0783e9416"
+  },
+  "github_org": "OperatorPhoenix",
+  "hardware_claim_scoping": {
+    "level_4_physical_bench_measured": false,
+    "max_claimed_level": "level_3_circuit_behavioral_rtl_verification"
+  },
+  "intended_public_release_date": "2027-01-01",
+  "lean_root": "TheiaAlgorithms",
+  "lean_root_namespace": "TheiaAlgorithms",
+  "lean_verification": {
+    "compiled_oleans": 7,
+    "compiler_auxiliary": 5,
+    "extended_c3_reflux_matched": "9/9",
+    "primary_declarations": 16,
+    "primary_theorems": 16,
+    "sorry_count": 0,
+    "standard_axioms_only": true
+  },
+  "license": "LicenseRef-MITNC-1.1",
+  "license_spdx": "LicenseRef-MITNC-1.1",
+  "public_theorem_index_sha256": "44a44eb5870df1a749faffd5dc0ac70931833361ca149f55fcd2fc2266200352",
+  "pypi_distribution_name": "theia-algorithms",
+  "pypi_name": "theia-algorithms",
+  "python_dependencies": [
+    "numpy>=1.24",
+    "arche-dynamics>=0.1.2,<0.2",
+    "theia-dynamics>=0.1.2,<0.2"
+  ],
+  "python_import_package": "theia_algorithms",
+  "python_package": "theia_algorithms",
+  "rc_jan1_final_build_epoch": 1798617600,
+  "rc_jan1_pass3_build_epoch": 1798639200,
+  "rc_jan1_pass4_source_date_epoch": 1798761600,
+  "rc_jan1_pass5_source_date_epoch": 1798761600,
+  "repo_name": "theia-algorithms",
+  "repository_url": "https://github.com/OperatorPhoenix/theia-algorithms",
+  "schema": "open_library_release_manifest.v2",
+  "source_date_epoch": 1798608496,
+  "symbol_redirects_sha256": "0bfb5f54144c3506c0f6bd71f7277302f178dcacdf185e1e0c5a64e0d8f973da",
+  "upstream_pins": {
+    "arche-dynamics": {
+      "bare_git_rev": "f720290e39d7e282e2d97f2bce05de5dc96db210",
+      "pypi_distribution": "arche-dynamics",
+      "version": "0.1.6"
+    },
+    "theia": {
+      "bare_git_rev": "93c83fe25a1783a3706cd325d8875fc76d725d34",
+      "pypi_distribution": "theia-dynamics",
+      "version": "0.1.6"
+    }
+  },
+  "version": "0.1.4"
+}

@@ -1,0 +1,70 @@
+{
+  "schema": "open_library_symbol_redirects.v1",
+  "package": "theia-algorithms",
+  "version": "0.1.0",
+  "redirects": [
+    {
+      "canonical_fqn": "AtlasTheory.Reflux.Cycle10HammingGaleShapleyMinCutAndThermodynamicsLaws.c10a_01_ford_fulkerson_backpressured_mincut_and_blind_splitter_overflow",
+      "public_fqn": "TheiaAlgorithms.FlowAndRouting.c10a_01_ford_fulkerson_backpressured_mincut_and_blind_splitter_overflow",
+      "canonical_file": "kernel/lean/AtlasTheory/Reflux/Cycle10HammingGaleShapleyMinCutAndThermodynamicsLaws.lean",
+      "public_module": "TheiaAlgorithms.FlowAndRouting",
+      "preservation_class": "exact_c3_expr_preserved"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.Reflux.Cycle9ToricStabilizerViterbiSparseHubAndAddictionLaws.c9c_02_tropical_viterbi_bellman_trellis_pruning_and_greedy_trap_recovery",
+      "public_fqn": "TheiaAlgorithms.DeductionAndInference.c9c_02_tropical_viterbi_bellman_trellis_pruning_and_greedy_trap_recovery",
+      "canonical_file": "kernel/lean/AtlasTheory/Reflux/Cycle9ToricStabilizerViterbiSparseHubAndAddictionLaws.lean",
+      "public_module": "TheiaAlgorithms.DeductionAndInference",
+      "preservation_class": "exact_c3_expr_preserved"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.Reflux.Cycle10HammingGaleShapleyMinCutAndThermodynamicsLaws.c10a_02_bipartite_gale_shapley_detailed_balance_vs_roommates_and_schnakenberg_ratchet",
+      "public_fqn": "TheiaAlgorithms.DistributedCoordination.c10a_02_bipartite_gale_shapley_detailed_balance_vs_roommates_and_schnakenberg_ratchet",
+      "canonical_file": "kernel/lean/AtlasTheory/Reflux/Cycle10HammingGaleShapleyMinCutAndThermodynamicsLaws.lean",
+      "public_module": "TheiaAlgorithms.DistributedCoordination",
+      "preservation_class": "exact_c3_expr_preserved"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.Reflux.Cycle10HammingGaleShapleyMinCutAndThermodynamicsLaws.c10a_03_huygens_synchronization_vs_tdma_zero_collision_and_antiphase_fairness",
+      "public_fqn": "TheiaAlgorithms.DistributedCoordination.c10a_03_huygens_synchronization_vs_tdma_zero_collision_and_antiphase_fairness",
+      "canonical_file": "kernel/lean/AtlasTheory/Reflux/Cycle10HammingGaleShapleyMinCutAndThermodynamicsLaws.lean",
+      "public_module": "TheiaAlgorithms.DistributedCoordination",
+      "preservation_class": "exact_c3_expr_preserved"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.Reflux.Cycle9ToricStabilizerViterbiSparseHubAndAddictionLaws.c9c_01_toric_xor4_zero_watt_cryogenic_stabilizer_and_homological_boundary_invariance",
+      "public_fqn": "TheiaAlgorithms.CryoQECAndPelgrom.c9c_01_toric_xor4_zero_watt_cryogenic_stabilizer_and_homological_boundary_invariance",
+      "canonical_file": "kernel/lean/AtlasTheory/Reflux/Cycle9ToricStabilizerViterbiSparseHubAndAddictionLaws.lean",
+      "public_module": "TheiaAlgorithms.CryoQECAndPelgrom",
+      "preservation_class": "exact_c3_expr_preserved"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.Reflux.Cycle8KirchhoffThermodynamicsRatiometricAndMatroidLaws.c8c_03_ratiometric_common_mode_invariance_shunt_trim_and_msl4_weber_order",
+      "public_fqn": "TheiaAlgorithms.CryoQECAndPelgrom.c8c_03_ratiometric_common_mode_invariance_shunt_trim_and_msl4_weber_order",
+      "canonical_file": "kernel/lean/AtlasTheory/Reflux/Cycle8KirchhoffThermodynamicsRatiometricAndMatroidLaws.lean",
+      "public_module": "TheiaAlgorithms.CryoQECAndPelgrom",
+      "preservation_class": "exact_c3_expr_preserved"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.Reflux.Cycle10HammingGaleShapleyMinCutAndThermodynamicsLaws.c10a_04_hamming74_order3_syndrome_intersection_clean_zero_disturb_and_rate_advantage",
+      "public_fqn": "TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_04_hamming74_order3_syndrome_intersection_clean_zero_disturb_and_rate_advantage",
+      "canonical_file": "kernel/lean/AtlasTheory/Reflux/Cycle10HammingGaleShapleyMinCutAndThermodynamicsLaws.lean",
+      "public_module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+      "preservation_class": "exact_c3_expr_preserved"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.Reflux.Cycle10HammingGaleShapleyMinCutAndThermodynamicsLaws.c10a_05_order3_2sparse_zero_ghost_and_explaining_away_deadzone",
+      "public_fqn": "TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_05_order3_2sparse_zero_ghost_and_explaining_away_deadzone",
+      "canonical_file": "kernel/lean/AtlasTheory/Reflux/Cycle10HammingGaleShapleyMinCutAndThermodynamicsLaws.lean",
+      "public_module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+      "preservation_class": "exact_c3_expr_preserved"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.Reflux.Cycle10HammingGaleShapleyMinCutAndThermodynamicsLaws.c10a_07_donoho_elad_coherence_uniqueness_and_hamming_two_bit_aliasing_converse",
+      "public_fqn": "TheiaAlgorithms.CodingSensingAndKirchhoff.c10a_07_donoho_elad_coherence_uniqueness_and_hamming_two_bit_aliasing_converse",
+      "canonical_file": "kernel/lean/AtlasTheory/Reflux/Cycle10HammingGaleShapleyMinCutAndThermodynamicsLaws.lean",
+      "public_module": "TheiaAlgorithms.CodingSensingAndKirchhoff",
+      "preservation_class": "exact_c3_expr_preserved"
+    }
+  ]
+}
